@@ -1,0 +1,27 @@
+1:"$Sreact.fragment"
+2:"static/chunks/825-23e91519e8305860.js"
+3:"static/chunks/app/_not-found/page-aeca7a1bf6a3cb9c.js"
+4:I[5587,["825","$2","492","$3"],""]
+8:I[9630,[],""]
+9:I[1380,[],""]
+d:I[887,[],"OutletBoundary"]
+e:"$Sreact.suspense"
+11:"ViewportBoundary"
+12:I[887,[],"$11"]
+13:"MetadataBoundary"
+14:I[887,[],"$13"]
+:HL["/ym-site/_next/static/css/267450193716fb35.css","style"]
+6:X
+b:X
+b:C
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","html",null,{"lang":"fa","dir":"rtl","children":["$","body",null,{"children":["$","main",null,{"className":"reading missing","children":[["$","i",null,{}],["$","h1",null,{"children":"۴۰۴"}],["$","p",null,{"children":"این صفحه پیدا نشد."}],["$","$L4",null,{"className":"cta","href":"/","children":"بازگشت به خانه ↖"}]]}]}]}],null,["$","$Ld",null,{"children":["$","$e",null,{"name":"Next.MetadataOutlet","children":"$@f"}]}]]}],"p":"$@10","v":null,"s":"$6"}}]]
+7:[["children",{"s":"/_not-found","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}],"p":"$@a","v":"$b","s":"$6"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/ym-site/_next/static/css/267450193716fb35.css","precedence":"next"}]],["$","html",null,{"lang":"fa","dir":"rtl","children":["$","body",null,{"children":["$","main",null,{"className":"reading missing","children":[["$","i",null,{}],["$","h1",null,{"children":"۴۰۴"}],["$","p",null,{"children":"این صفحه پیدا نشد."}],["$","$L4",null,{"className":"cta","href":"/","children":"بازگشت به خانه ↖"}]]}]}]}]]}],"p":"$@5","v":null,"s":"$6"},"c":"$Q7"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L12",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"صفحه پیدا نشد"}],["$","meta","1",{"name":"robots","content":"noindex"}]]}]}],null]}],null]}],"p":"$@15","v":null,"s":"$6"}},"u":"$@16","b":"7GbhEgNWsG-wB_7K7g3pG"}
+f:null
+6:300
+16:true
+6:C
+a:"$undefined"
+5:"$undefined"
+15:"$undefined"
+10:"$undefined"
