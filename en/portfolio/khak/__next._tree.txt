@@ -1,0 +1,7 @@
+:HL["/ym-site/_next/static/css/81dd4da9cf51744b.css","style"]
+5:[["children",{"s":"__PAGE__","h":160}]]
+4:[["children",{"s":{"n":"slug","t":"d","k":"khak","s":[]},"h":131168,"c":"$Q5"}]]
+3:[["children",{"s":"portfolio","h":262240,"c":"$Q4"}]]
+2:[["children",{"s":"en","h":262256,"c":"$Q3"}]]
+1:[["children",{"s":"(english)","h":262256,"c":"$Q2"}]]
+0:{"b":"kTtrFRPM9lFg0lUTHmJP0","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
